@@ -39,7 +39,6 @@ class StaticDataProvider extends ServiceProvider
             ['name' => 'Category', 'url' => '#', 'submenu' => $categories->toArray()],
             ['name' => 'Gallery', 'url' => '#', 'submenuGalery' => $galeries],
             ['name' => 'Visi Misi', 'url' => url('/visiMisi')],
-            ['name' => 'Profile', 'url' => url('/order')],
             ['name' => 'Contact', 'url' => url('/contact')],
         ];
 

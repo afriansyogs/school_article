@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}" class="scroll-smooth">
     <head>
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -11,7 +11,6 @@
     <body>
         @include('components.navbar')
         {{-- @php dd($menuData); @endphp --}}
-        
         @yield('content')
         @include('components.footer')
     </body>
