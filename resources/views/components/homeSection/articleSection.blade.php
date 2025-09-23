@@ -29,7 +29,7 @@
           <p>{{ $article->description }}</p>
         </div>
         <div class="mt-4 flex justify-end">
-          <a href="#" class="flex items-center gap-2 btn bg-blue-600 text-white px-4 py-2 rounded-lg shadow-md hover:bg-blue-700 transition">
+          <a href={{ route('detailArticle', $article->id) }} class="flex items-center gap-2 btn bg-blue-600 text-white px-4 py-2 rounded-lg shadow-md hover:bg-blue-700 transition">
             Baca Selengkapnya <i class="fas fa-arrow-right"></i>
           </a>
         </div>

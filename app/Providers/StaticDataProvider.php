@@ -42,8 +42,16 @@ class StaticDataProvider extends ServiceProvider
             ['name' => 'Contact', 'url' => url('/contact')],
         ];
 
+        $sosmedData = [
+            ['name' => 'Instagram', 'icon' => 'fa-brands fa-instagram', 'link' => "https://www.instagram.com/smanegeri4semarang"],
+            ['name' => 'Youtube', 'icon' => 'fa-brands fa-youtube', 'link' => "https://www.youtube.com/@smanegeri4semarang"],
+            ['name' => 'TikTok', 'icon' => 'fa-brands fa-tiktok', 'link' => "https://www.tiktok.com/@sman4semarang"],
+            ['name' => 'Facebook', 'icon' => 'fa-brands fa-facebook-f', 'link' => "https://web.facebook.com/p/SMA-Negeri-4-Semarang-100067903942836/?_rdc=1&_rdr#"],
+        ];
+
         View::share([
             'menuData' => $menuData,
+            'sosmedData' => $sosmedData
         ]);
     }
 }

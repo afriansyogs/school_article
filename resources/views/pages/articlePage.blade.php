@@ -1,7 +1,7 @@
 @extends('layout.layoutUser')
 @section('content')
 <div class="mt-12 min-h-screen bg-gradient-to-b from-white to-red-50">
-  <div class="container mx-auto px-4 py-8">
+  <div class="mx-auto px-4 py-8">
     <!-- Hero Section -->
     <div class="mt-10 mb-8 text-center">
       <h1 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-4">

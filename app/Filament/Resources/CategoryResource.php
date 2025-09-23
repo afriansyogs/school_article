@@ -48,8 +48,8 @@ class CategoryResource extends Resource
             ])
             ->filters([
                 Tables\Filters\TrashedFilter::make(),
-                Tables\Filters\SelectFilter::make('Category')
-                    ->relationship('category', 'category_name'),
+                Tables\Filters\SelectFilter::make('category_name')
+                    ->options(fn () => Category::pluck('category_name', 'category_name'))
             ])
             ->actions([
                 Tables\Actions\EditAction::make(),

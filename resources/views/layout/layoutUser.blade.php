@@ -6,7 +6,6 @@
         <meta name="csrf-token" content="{{ csrf_token() }}">
         <title>SCHOOL ARTICLE</title>
         @include('link.link')
-        {{-- @vite('resources/css/app.css') --}}
     </head>
     <body>
         @include('components.navbar')

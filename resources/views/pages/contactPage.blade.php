@@ -1,10 +1,10 @@
 @extends('layout.layoutUser')
 @section('content')
-<div class="bg-cover bg-center h-96 relative" style="background-image: url('https://placehold.co/1920x400');">
+<div class="bg-cover bg-center h-96 relative" style="background-image: url('/assets/img/smapaPict1.jpeg');">
     <div class="absolute inset-0 bg-black opacity-50"></div>
     <div class="container mx-auto relative z-10 flex flex-col items-center justify-center h-full text-center text-white">
         <h1 class="text-4xl font-bold">Contact Us</h1>
-        <p class="mt-4">Kassapay is ready to provide the right solution according to your needs</p>
+        <p class="mt-2">Kami siap membantu Anda. Silakan hubungi kami melalui informasi berikut!</p>
     </div>
 </div>
 
@@ -12,7 +12,7 @@
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
         <div>
             <h2 class="text-2xl font-bold mb-4">Hubungi kami</h2>
-            <p class="mb-6">Sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus.</p>
+            <p class="mb-6">Untuk pertanyaan, saran, atau kerja sama, jangan ragu untuk menghubungi kami.</p>
             <div class="mb-4 space-y-4">
                 <div class="flex items-center space-x-4">
                     <div class="btn btn-circle bg-red-500 text-white hover:bg-red-500">
@@ -43,21 +43,20 @@
                 </div>
             </div>
             <h3 class="font-bold mt-6 mb-2">Follow social media kami</h3>
-            <div class=" flex items-center"> 
-                <div class="flex space-x-4">
-                    <a href="#" class="btn btn-circle bg-blue-600 text-white hover:bg-blue-700 hover:scale-110 transition-transform duration-300 shadow-lg hover:shadow-xl">
-                        <i class="fab fa-facebook-f"></i>
+            <div class=" flex items-center space-x-5"> 
+                @foreach ($sosmedData as $sosmed)
+                @php
+                    $bgColorSosmed = [
+                        'Instagram' => 'bg-pink-500',
+                        'Youtube' => 'bg-red-500',
+                        'TikTok' => 'bg-black',
+                    ];
+                    $bgSosmed = $bgColorSosmed[$sosmed['name']] ?? 'bg-blue-500';
+                @endphp
+                    <a href={{ $sosmed['link'] }} class="btn btn-circle text-white hover:scale-110 transition-transform duration-300 shadow-lg hover:shadow-xl {{ $bgSosmed}}">
+                        <i class="{{ $sosmed['icon'] }}"></i>
                     </a>
-                    <a href="#" class="btn btn-circle bg-pink-500 text-white hover:bg-pink-600 hover:scale-110 transition-transform duration-300 shadow-lg hover:shadow-xl">
-                        <i class="fab fa-instagram"></i>
-                    </a>
-                    <a href="#" class="btn btn-circle bg-blue-400 text-white hover:bg-blue-500 hover:scale-110 transition-transform duration-300 shadow-lg hover:shadow-xl">
-                        <i class="fab fa-twitter"></i>
-                    </a>
-                    <a href="#" class="btn btn-circle bg-red-600 text-white hover:bg-red-700 hover:scale-110 transition-transform duration-300 shadow-lg hover:shadow-xl">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                </div>
+                @endforeach
             </div>
             
             

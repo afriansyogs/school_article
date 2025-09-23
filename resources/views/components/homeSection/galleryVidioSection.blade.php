@@ -1,4 +1,4 @@
-<div class="container mx-auto px-6  py-8">
+<div class=" mx-auto px-6  py-8">
     <x-point text="Vidio" />
     <div class="mt-2 flex justify-between items-end">
         <div class="text-2xl md:text-4xl lg:text-4xl font-bold">Vidio Album</div>

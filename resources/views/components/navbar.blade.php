@@ -54,7 +54,6 @@ $currentUrl = url()->current();
       </ul>    
     </div>
   
-    <!-- Menu End (User & Cart) -->
     <div class="flex items-center gap-x-2">
       <!-- Toggle Button -->
       <button id="navbar-toggle" class="rounded-full px-3 py-2 text-white hover:bg-white hover:text-red-600 lg:hidden" 

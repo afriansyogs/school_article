@@ -26,7 +26,6 @@ class MasterController extends Controller
                         ->select('*', DB::raw('IF(LENGTH(description) > 100, CONCAT(SUBSTRING(description, 1, 100), "..."), description) as description'))
                         ->limit(8)
                         ->get();  
-    // return $articles;
   }
 
   private function getGalleryFotoHome() {
@@ -81,14 +80,7 @@ class MasterController extends Controller
 
     $articles = $query->paginate(12);
 
-    // foreach ($articles as $article) {
-    //   if (strlen($article->description) > 100) {
-    //       $article->description = substr($article->description, 0, 100) . '...';
-    //   }
-    // }
-
-    // Ambil semua kategori dan brand untuk dropdown filter
-    $categories = Category::all();
+    $categories = Category::get();
 
     return view('pages.articlePage', compact('articles', 'categories'));
   }
